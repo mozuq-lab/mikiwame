@@ -1,0 +1,10 @@
+# 画面の中だけで完結する表（サーバーのデータは変わらない）
+name: 表の行を検索して削除する
+url: /webtables
+tags: [public, demoqa]
+steps:
+  - 確認: 表に Alden という人が載っている
+  - Alden さんの行を削除する
+  - 確認: 表に Alden という人は載っていない
+  - 表の検索に「Cierra」を入れる
+  - 確認: 表には Cierra の行だけが表示されている

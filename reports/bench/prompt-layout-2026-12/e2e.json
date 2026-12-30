@@ -1,0 +1,159 @@
+{
+ "startedAt": "2026-12-19T15:20:03.171Z",
+ "commit": "b017bc4",
+ "model": "strands-decider>d3:4b",
+ "embed": "embeddinggemma",
+ "workers": 4,
+ "idMode": "run",
+ "loadedStart": [
+  "embeddinggemma:latest",
+  "strands-decider:latest",
+  "d3:4b"
+ ],
+ "passes": [
+  {
+   "layout": "current",
+   "round": 1,
+   "passed": 11,
+   "scenarios": 11,
+   "modelMs": 223419.88475100003,
+   "durationMs": 74949.974625,
+   "modelCalls": 92,
+   "escalations": 27,
+   "loadedEnd": [
+    "strands-decider:latest",
+    "embeddinggemma:latest",
+    "d3:4b"
+   ],
+   "failed": []
+  },
+  {
+   "layout": "screen",
+   "round": 1,
+   "passed": 11,
+   "scenarios": 11,
+   "modelMs": 281772.52074600005,
+   "durationMs": 95070.96075,
+   "modelCalls": 91,
+   "escalations": 13,
+   "loadedEnd": [
+    "strands-decider:latest",
+    "embeddinggemma:latest",
+    "d3:4b"
+   ],
+   "failed": []
+  },
+  {
+   "layout": "pruned",
+   "round": 1,
+   "passed": 11,
+   "scenarios": 11,
+   "modelMs": 170817.31629400016,
+   "durationMs": 65061.754084000015,
+   "modelCalls": 91,
+   "escalations": 9,
+   "loadedEnd": [
+    "strands-decider:latest",
+    "d3:4b",
+    "embeddinggemma:latest"
+   ],
+   "failed": []
+  },
+  {
+   "layout": "current",
+   "round": 2,
+   "passed": 11,
+   "scenarios": 11,
+   "modelMs": 208047.47853900012,
+   "durationMs": 71407.49358400001,
+   "modelCalls": 92,
+   "escalations": 25,
+   "loadedEnd": [
+    "strands-decider:latest",
+    "embeddinggemma:latest",
+    "d3:4b"
+   ],
+   "failed": []
+  },
+  {
+   "layout": "screen",
+   "round": 2,
+   "passed": 11,
+   "scenarios": 11,
+   "modelMs": 289791.58750599995,
+   "durationMs": 97804.34270799998,
+   "modelCalls": 92,
+   "escalations": 12,
+   "loadedEnd": [
+    "strands-decider:latest",
+    "embeddinggemma:latest",
+    "d3:4b"
+   ],
+   "failed": []
+  },
+  {
+   "layout": "pruned",
+   "round": 2,
+   "passed": 11,
+   "scenarios": 11,
+   "modelMs": 177841.62595299986,
+   "durationMs": 66930.20662499999,
+   "modelCalls": 92,
+   "escalations": 10,
+   "loadedEnd": [
+    "strands-decider:latest",
+    "d3:4b",
+    "embeddinggemma:latest"
+   ],
+   "failed": []
+  },
+  {
+   "layout": "current",
+   "round": 3,
+   "passed": 11,
+   "scenarios": 11,
+   "modelMs": 213378.3327069998,
+   "durationMs": 76005.66549999994,
+   "modelCalls": 92,
+   "escalations": 26,
+   "loadedEnd": [
+    "strands-decider:latest",
+    "embeddinggemma:latest",
+    "d3:4b"
+   ],
+   "failed": []
+  },
+  {
+   "layout": "screen",
+   "round": 3,
+   "passed": 11,
+   "scenarios": 11,
+   "modelMs": 300771.0179169993,
+   "durationMs": 100113.5085,
+   "modelCalls": 93,
+   "escalations": 14,
+   "loadedEnd": [
+    "strands-decider:latest",
+    "d3:4b",
+    "embeddinggemma:latest"
+   ],
+   "failed": []
+  },
+  {
+   "layout": "pruned",
+   "round": 3,
+   "passed": 11,
+   "scenarios": 11,
+   "modelMs": 186778.1073830002,
+   "durationMs": 69372.85183399997,
+   "modelCalls": 90,
+   "escalations": 10,
+   "loadedEnd": [
+    "strands-decider:latest",
+    "embeddinggemma:latest",
+    "d3:4b"
+   ],
+   "failed": []
+  }
+ ]
+}

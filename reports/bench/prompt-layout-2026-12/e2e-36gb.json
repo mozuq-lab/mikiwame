@@ -1,0 +1,111 @@
+{
+ "startedAt": "2026-12-25T05:34:37.327Z",
+ "commit": "0b86fb7",
+ "model": "strands-decider>d3:4b",
+ "embed": "embeddinggemma",
+ "workers": 4,
+ "idMode": "run",
+ "loadedStart": [
+  "embeddinggemma:latest",
+  "d3:4b",
+  "strands-decider:latest"
+ ],
+ "passes": [
+  {
+   "layout": "current",
+   "round": 1,
+   "passed": 11,
+   "scenarios": 11,
+   "modelMs": 57671.10987999998,
+   "durationMs": 24302.160334,
+   "modelCalls": 73,
+   "escalations": 26,
+   "loadedEnd": [
+    "embeddinggemma:latest",
+    "strands-decider:latest",
+    "d3:4b"
+   ],
+   "failed": []
+  },
+  {
+   "layout": "pruned",
+   "round": 1,
+   "passed": 11,
+   "scenarios": 11,
+   "modelMs": 44591.201998000004,
+   "durationMs": 21555.047583,
+   "modelCalls": 71,
+   "escalations": 11,
+   "loadedEnd": [
+    "d3:4b",
+    "embeddinggemma:latest",
+    "strands-decider:latest"
+   ],
+   "failed": []
+  },
+  {
+   "layout": "current",
+   "round": 2,
+   "passed": 11,
+   "scenarios": 11,
+   "modelMs": 63564.15483700004,
+   "durationMs": 25012.907957999996,
+   "modelCalls": 74,
+   "escalations": 28,
+   "loadedEnd": [
+    "strands-decider:latest",
+    "embeddinggemma:latest",
+    "d3:4b"
+   ],
+   "failed": []
+  },
+  {
+   "layout": "pruned",
+   "round": 2,
+   "passed": 11,
+   "scenarios": 11,
+   "modelMs": 44523.302289999934,
+   "durationMs": 21104.642542,
+   "modelCalls": 72,
+   "escalations": 10,
+   "loadedEnd": [
+    "strands-decider:latest",
+    "embeddinggemma:latest",
+    "d3:4b"
+   ],
+   "failed": []
+  },
+  {
+   "layout": "current",
+   "round": 3,
+   "passed": 11,
+   "scenarios": 11,
+   "modelMs": 57648.81029500002,
+   "durationMs": 23838.28287499999,
+   "modelCalls": 73,
+   "escalations": 27,
+   "loadedEnd": [
+    "embeddinggemma:latest",
+    "strands-decider:latest",
+    "d3:4b"
+   ],
+   "failed": []
+  },
+  {
+   "layout": "pruned",
+   "round": 3,
+   "passed": 11,
+   "scenarios": 11,
+   "modelMs": 43201.632831000024,
+   "durationMs": 21035.20874999999,
+   "modelCalls": 71,
+   "escalations": 10,
+   "loadedEnd": [
+    "strands-decider:latest",
+    "d3:4b",
+    "embeddinggemma:latest"
+   ],
+   "failed": []
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+node_modules/
+.mikiwame-cache/
+test-results/
+exported/
+*.log
+*.state.json
+# 計測結果は、文書が参照するものだけ残す
+reports/*
+!reports/bench/
+!reports/e2e/
+reports/e2e/*
+!reports/e2e/summary.md
+!reports/triage-bugs.json
+!reports/public-live/
+reports/public-live/*
+!reports/public-live/summary*.md
+# 外のサイトから記録した画面。文章の権利は相手のサイトにあり、ほかの利用者が入れた文字も入るので、公開しない（node bench/public/capture.ts で取り直す）
+bench/public/fixtures.json
+bench/public/unseen-fixtures.json
+bench/public/business-fixtures.json

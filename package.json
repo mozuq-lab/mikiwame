@@ -1,0 +1,32 @@
+{
+  "name": "mikiwame",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Jev形式の意思決定モデル（Ollama /v1/systemone）とPlaywrightで動く、高速なWebシステムテストエージェント",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "mikiwame": "./bin/mikiwame.js"
+  },
+  "scripts": {
+    "demo": "node demo-app/server.ts",
+    "test": "node --test 'test/*.test.ts'",
+    "typecheck": "tsc --noEmit",
+    "bench": "node bench/run.ts",
+    "e2e": "node src/cli.ts run scenarios --demo"
+  },
+  "engines": {
+    "node": ">=24"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.32.2",
+    "playwright": "^1.66.0",
+    "yaml": "^2.9.1",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.0",
+    "@types/node": "^24.19.5",
+    "typescript": "^7.0.2"
+  }
+}

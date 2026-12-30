@@ -1,0 +1,12 @@
+# トリアージの準備用（mikiwame triage --setup scenarios/setup/login-and-cart.yaml）。
+# scenarios/ 全体を run したときにも普通のシナリオとして動く
+name: 準備：ログインしてカートに商品を入れる
+url: /login
+tags: [setup]
+steps:
+  - メールアドレスに「taro@example.com」と入力
+  - パスワードに「password123」と入力
+  - ログインボタンを押す
+  - /products/5 を開く
+  - カートに追加する
+  - 「カートに追加しました」と表示されている

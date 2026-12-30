@@ -1,0 +1,662 @@
+{
+  "start": "http://127.0.0.1:54857",
+  "model": "strands-decider→d3:4b",
+  "durationMs": 15959.266416999999,
+  "pages": [
+    {
+      "url": "http://127.0.0.1:54857/",
+      "status": 200,
+      "title": "トップ | こもれび雑貨店",
+      "flags": [],
+      "scores": {
+        "error": 0.0927795968600936,
+        "notfound": 0.1525087062460213,
+        "broken": 0.16057918075453695,
+        "empty": 0.1901207702520584
+      },
+      "consoleErrors": [],
+      "ms": 944.615667
+    },
+    {
+      "url": "http://127.0.0.1:54857/about",
+      "status": 200,
+      "title": "会社概要 | こもれび雑貨店",
+      "flags": [],
+      "scores": {
+        "error": 0.08097637852750982,
+        "notfound": 0.11868643624227423,
+        "broken": 0.09829477135524534,
+        "empty": 0.06748814999007427
+      },
+      "consoleErrors": [],
+      "ms": 826.1759579999998
+    },
+    {
+      "url": "http://127.0.0.1:54857/admin/products",
+      "status": 200,
+      "title": "商品管理 | こもれび雑貨店",
+      "flags": [
+        {
+          "key": "console",
+          "text": "JavaScriptのエラー: Cannot read properties of undefined (reading 'total')",
+          "p": 1,
+          "source": "rule"
+        }
+      ],
+      "scores": {
+        "error": 0.11550316490882676,
+        "notfound": 0.12424867820752152,
+        "broken": 0.14619410792528734,
+        "empty": 0.17644480377685867
+      },
+      "consoleErrors": [
+        "Cannot read properties of undefined (reading 'total')"
+      ],
+      "ms": 944.0295420000002
+    },
+    {
+      "url": "http://127.0.0.1:54857/admin/products/1/edit",
+      "status": 200,
+      "title": "「ワイヤレスイヤホン」の編集 | こもれび雑貨店",
+      "flags": [],
+      "scores": {
+        "error": 0.13912448556902896,
+        "notfound": 0.12019362939291732,
+        "broken": 0.0056540664305792555,
+        "empty": 0.003346219311459783
+      },
+      "consoleErrors": [],
+      "ms": 1820.3805829999992
+    },
+    {
+      "url": "http://127.0.0.1:54857/admin/products/10/edit",
+      "status": 200,
+      "title": "「撥水トートバッグ」の編集 | こもれび雑貨店",
+      "flags": [],
+      "scores": {
+        "error": 0.11673396408713392,
+        "notfound": 0.11075673916600716,
+        "broken": 0.002853582802473017,
+        "empty": 0.001535628526512709
+      },
+      "consoleErrors": [],
+      "ms": 2582.6108750000003
+    },
+    {
+      "url": "http://127.0.0.1:54857/admin/products/11/edit",
+      "status": 200,
+      "title": "「ウールマフラー」の編集 | こもれび雑貨店",
+      "flags": [],
+      "scores": {
+        "error": 0.13332679661689148,
+        "notfound": 0.11476957325240199,
+        "broken": 0.17595556448410263,
+        "empty": 0.19372517236510997
+      },
+      "consoleErrors": [],
+      "ms": 1357.207124999999
+    },
+    {
+      "url": "http://127.0.0.1:54857/admin/products/12/edit",
+      "status": 200,
+      "title": "「レザーキーケース」の編集 | こもれび雑貨店",
+      "flags": [],
+      "scores": {
+        "error": 0.11227002514417414,
+        "notfound": 0.11006576193044447,
+        "broken": 0.18953094278266797,
+        "empty": 0.005344127808580283
+      },
+      "consoleErrors": [],
+      "ms": 1348.6642499999998
+    },
+    {
+      "url": "http://127.0.0.1:54857/admin/products/2/edit",
+      "status": 200,
+      "title": "「ノイズキャンセリングヘッドホン」の編集 | こもれび雑貨店",
+      "flags": [],
+      "scores": {
+        "error": 0.12022208570693953,
+        "notfound": 0.12271787828205458,
+        "broken": 0.1923641551712791,
+        "empty": 0.19259356935331431
+      },
+      "consoleErrors": [],
+      "ms": 1302.6342919999997
+    },
+    {
+      "url": "http://127.0.0.1:54857/admin/products/3/edit",
+      "status": 200,
+      "title": "「Bluetoothスピーカー」の編集 | こもれび雑貨店",
+      "flags": [],
+      "scores": {
+        "error": 0.11581577210121786,
+        "notfound": 0.118189057010537,
+        "broken": 0.18365940359198438,
+        "empty": 0.18251397195547578
+      },
+      "consoleErrors": [],
+      "ms": 1462.864458
+    },
+    {
+      "url": "http://127.0.0.1:54857/admin/products/4/edit",
+      "status": 200,
+      "title": "「ステンレス電気ケトル」の編集 | こもれび雑貨店",
+      "flags": [],
+      "scores": {
+        "error": 0.1355468636875093,
+        "notfound": 0.1156513493794199,
+        "broken": 0.005689822628758372,
+        "empty": 0.005464198498271827
+      },
+      "consoleErrors": [],
+      "ms": 2256.9784999999993
+    },
+    {
+      "url": "http://127.0.0.1:54857/admin/products/5/edit",
+      "status": 200,
+      "title": "「ハンドドリップコーヒーセット」の編集 | こもれび雑貨店",
+      "flags": [],
+      "scores": {
+        "error": 0.13889554414727037,
+        "notfound": 0.12712824862446165,
+        "broken": 0.0185735080343305,
+        "empty": 0.006136623381427552
+      },
+      "consoleErrors": [],
+      "ms": 2438.732667000001
+    },
+    {
+      "url": "http://127.0.0.1:54857/admin/products/6/edit",
+      "status": 200,
+      "title": "「波佐見焼マグカップ」の編集 | こもれび雑貨店",
+      "flags": [],
+      "scores": {
+        "error": 0.11128415538390182,
+        "notfound": 0.11281909165957224,
+        "broken": 0.0029154283402101884,
+        "empty": 0.003393083985019156
+      },
+      "consoleErrors": [],
+      "ms": 3262.106125000001
+    },
+    {
+      "url": "http://127.0.0.1:54857/admin/products/7/edit",
+      "status": 200,
+      "title": "「リネンクッションカバー」の編集 | こもれび雑貨店",
+      "flags": [],
+      "scores": {
+        "error": 0.13925624656155028,
+        "notfound": 0.13035665178818792,
+        "broken": 0.006402028421398018,
+        "empty": 0.0035318277190423443
+      },
+      "consoleErrors": [],
+      "ms": 3557.310292000001
+    },
+    {
+      "url": "http://127.0.0.1:54857/admin/products/8/edit",
+      "status": 200,
+      "title": "「アロマディフューザー」の編集 | こもれび雑貨店",
+      "flags": [],
+      "scores": {
+        "error": 0.11762227274018375,
+        "notfound": 0.11595914791599535,
+        "broken": 0.0030985228021964454,
+        "empty": 0.0021395485754433334
+      },
+      "consoleErrors": [],
+      "ms": 3619.3690829999996
+    },
+    {
+      "url": "http://127.0.0.1:54857/admin/products/9/edit",
+      "status": 200,
+      "title": "「LEDデスクライト」の編集 | こもれび雑貨店",
+      "flags": [],
+      "scores": {
+        "error": 0.10985964624267991,
+        "notfound": 0.11472279382378332,
+        "broken": 0.002423638846700337,
+        "empty": 0.0035009656003491744
+      },
+      "consoleErrors": [],
+      "ms": 3028.681790999999
+    },
+    {
+      "url": "http://127.0.0.1:54857/admin/products/new",
+      "status": 200,
+      "title": "商品の新規作成 | こもれび雑貨店",
+      "flags": [],
+      "scores": {
+        "error": 0.09581611163073,
+        "notfound": 0.12505150479182445,
+        "broken": 0.1466761772726911,
+        "empty": 0.14897933041430328
+      },
+      "consoleErrors": [],
+      "ms": 884.7257500000005
+    },
+    {
+      "url": "http://127.0.0.1:54857/cart",
+      "status": 200,
+      "title": "カート | こもれび雑貨店",
+      "flags": [
+        {
+          "key": "broken",
+          "text": "undefined、NaN、null、{{ }} のような、プログラムの値や記号がそのまま画面に出ている",
+          "p": 0.9923960486149059,
+          "source": "model"
+        },
+        {
+          "key": "rule",
+          "text": "undefined / NaN が出ている",
+          "p": 1,
+          "source": "rule"
+        }
+      ],
+      "scores": {
+        "error": 0.1241389374312885,
+        "notfound": 0.11394607863290611,
+        "broken": 0.9923960486149059,
+        "empty": 0.16736107638466935
+      },
+      "consoleErrors": [],
+      "ms": 962.2102500000001
+    },
+    {
+      "url": "http://127.0.0.1:54857/checkout",
+      "status": 200,
+      "title": "ご注文手続き | こもれび雑貨店",
+      "flags": [],
+      "scores": {
+        "error": 0.13031943363384949,
+        "notfound": 0.10377838047423665,
+        "broken": 0.18697683924714356,
+        "empty": 0.14946862377627987
+      },
+      "consoleErrors": [],
+      "ms": 758.9574590000011
+    },
+    {
+      "url": "http://127.0.0.1:54857/contact",
+      "status": 200,
+      "title": "お問い合わせ | こもれび雑貨店",
+      "flags": [],
+      "scores": {
+        "error": 0.08946616489639565,
+        "notfound": 0.11958555613713756,
+        "broken": 0.12517304634365384,
+        "empty": 0.16207551720787625
+      },
+      "consoleErrors": [],
+      "ms": 537.0749590000005
+    },
+    {
+      "url": "http://127.0.0.1:54857/mypage",
+      "status": 200,
+      "title": "マイページ | こもれび雑貨店",
+      "flags": [
+        {
+          "key": "empty",
+          "text": "本来表示されるはずの内容がなく、画面がほとんど空である",
+          "p": 0.895984861832286,
+          "source": "model"
+        }
+      ],
+      "scores": {
+        "error": 0.10322230640604309,
+        "notfound": 0.16789951207137516,
+        "broken": 0.10168838003423003,
+        "empty": 0.895984861832286
+      },
+      "consoleErrors": [],
+      "ms": 756.1736250000004
+    },
+    {
+      "url": "http://127.0.0.1:54857/mypage/orders",
+      "status": 404,
+      "title": "ページが見つかりません | こもれび雑貨店",
+      "flags": [
+        {
+          "key": "error",
+          "text": "エラー画面、またはシステムのエラーメッセージが表示されている",
+          "p": 0.9785962032304303,
+          "source": "model"
+        },
+        {
+          "key": "notfound",
+          "text": "ページが見つからないことを示す画面である",
+          "p": 0.9551433636124815,
+          "source": "model"
+        },
+        {
+          "key": "empty",
+          "text": "本来表示されるはずの内容がなく、画面がほとんど空である",
+          "p": 0.8461987899774751,
+          "source": "model"
+        },
+        {
+          "key": "console",
+          "text": "JavaScriptのエラー: Failed to load resource: the server responded with a status of 404 (Not Found)",
+          "p": 1,
+          "source": "rule"
+        },
+        {
+          "key": "http",
+          "text": "HTTP 404",
+          "p": 1,
+          "source": "rule"
+        }
+      ],
+      "scores": {
+        "error": 0.9785962032304303,
+        "notfound": 0.9551433636124815,
+        "broken": 0.08936839881602353,
+        "empty": 0.8461987899774751
+      },
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 404 (Not Found)"
+      ],
+      "ms": 1240.288375
+    },
+    {
+      "url": "http://127.0.0.1:54857/mypage/profile",
+      "status": 200,
+      "title": "プロフィール編集 | こもれび雑貨店",
+      "flags": [],
+      "scores": {
+        "error": 0.13668377789116198,
+        "notfound": 0.09600911963495731,
+        "broken": 0.169315169950108,
+        "empty": 0.15017221842450956
+      },
+      "consoleErrors": [],
+      "ms": 772.9200830000009
+    },
+    {
+      "url": "http://127.0.0.1:54857/privacy",
+      "status": 200,
+      "title": "プライバシーポリシー | こもれび雑貨店",
+      "flags": [],
+      "scores": {
+        "error": 0.10606033795116664,
+        "notfound": 0.10889566328695385,
+        "broken": 0.08826675752163916,
+        "empty": 0.02911829831381797
+      },
+      "consoleErrors": [],
+      "ms": 778.1003330000003
+    },
+    {
+      "url": "http://127.0.0.1:54857/products",
+      "status": 200,
+      "title": "商品一覧 | こもれび雑貨店",
+      "flags": [],
+      "scores": {
+        "error": 0.07122074727249256,
+        "notfound": 0.12261313191663044,
+        "broken": 0.17216873766723997,
+        "empty": 0.1049201884740308
+      },
+      "consoleErrors": [],
+      "ms": 725.8931249999996
+    },
+    {
+      "url": "http://127.0.0.1:54857/products?category=audio",
+      "status": 200,
+      "title": "商品一覧 | こもれび雑貨店",
+      "flags": [],
+      "scores": {
+        "error": 0.07690978692980877,
+        "notfound": 0.11441074093867552,
+        "broken": 0.1904317095373457,
+        "empty": 0.1304737903956832
+      },
+      "consoleErrors": [],
+      "ms": 647.9307499999995
+    },
+    {
+      "url": "http://127.0.0.1:54857/products?category=kitchen",
+      "status": 200,
+      "title": "商品一覧 | こもれび雑貨店",
+      "flags": [
+        {
+          "key": "broken",
+          "text": "undefined、NaN、null、{{ }} のような、プログラムの値や記号がそのまま画面に出ている",
+          "p": 0.9872738533824776,
+          "source": "model"
+        },
+        {
+          "key": "rule",
+          "text": "undefined / NaN が出ている",
+          "p": 1,
+          "source": "rule"
+        }
+      ],
+      "scores": {
+        "error": 0.11921235643875325,
+        "notfound": 0.0010864524333178349,
+        "broken": 0.9872738533824776,
+        "empty": 0.10201176150291132
+      },
+      "consoleErrors": [],
+      "ms": 882.5139999999992
+    },
+    {
+      "url": "http://127.0.0.1:54857/products?page=1",
+      "status": 200,
+      "title": "商品一覧 | こもれび雑貨店",
+      "flags": [],
+      "scores": {
+        "error": 0.07040895417005763,
+        "notfound": 0.13247910286507714,
+        "broken": 0.16653986944938945,
+        "empty": 0.11253680093453415
+      },
+      "consoleErrors": [],
+      "ms": 194.44154200000048
+    },
+    {
+      "url": "http://127.0.0.1:54857/products?page=2",
+      "status": 200,
+      "title": "商品一覧 | こもれび雑貨店",
+      "flags": [],
+      "scores": {
+        "error": 0.07445552043327881,
+        "notfound": 0.19390711721708273,
+        "broken": 0.15545545431273353,
+        "empty": 0.15609686492896813
+      },
+      "consoleErrors": [],
+      "ms": 198.01329199999964
+    },
+    {
+      "url": "http://127.0.0.1:54857/products/1",
+      "status": 200,
+      "title": "ワイヤレスイヤホン | こもれび雑貨店",
+      "flags": [],
+      "scores": {
+        "error": 0.08789974345686619,
+        "notfound": 0.13250814627418145,
+        "broken": 0.19408230666997286,
+        "empty": 0.13782701839390735
+      },
+      "consoleErrors": [],
+      "ms": 787.5072909999999
+    },
+    {
+      "url": "http://127.0.0.1:54857/products/10",
+      "status": 200,
+      "title": "撥水トートバッグ | こもれび雑貨店",
+      "flags": [],
+      "scores": {
+        "error": 0.09468359256630385,
+        "notfound": 0.14159698287488295,
+        "broken": 0.1832683418460398,
+        "empty": 0.14984294490022862
+      },
+      "consoleErrors": [],
+      "ms": 195.4267090000012
+    },
+    {
+      "url": "http://127.0.0.1:54857/products/12",
+      "status": 200,
+      "title": "レザーキーケース | こもれび雑貨店",
+      "flags": [],
+      "scores": {
+        "error": 0.093395529286374,
+        "notfound": 0.13138678194473188,
+        "broken": 0.1565108183881989,
+        "empty": 0.1434198654660729
+      },
+      "consoleErrors": [],
+      "ms": 476.1642499999998
+    },
+    {
+      "url": "http://127.0.0.1:54857/products/2",
+      "status": 200,
+      "title": "ノイズキャンセリングヘッドホン | こもれび雑貨店",
+      "flags": [],
+      "scores": {
+        "error": 0.08382349685779433,
+        "notfound": 0.13892448076762023,
+        "broken": 0.19180970481352205,
+        "empty": 0.1388756823616122
+      },
+      "consoleErrors": [],
+      "ms": 195.41041700000096
+    },
+    {
+      "url": "http://127.0.0.1:54857/products/3",
+      "status": 200,
+      "title": "Bluetoothスピーカー | こもれび雑貨店",
+      "flags": [],
+      "scores": {
+        "error": 0.08275559623120743,
+        "notfound": 0.14206114695784705,
+        "broken": 0.18377355838307058,
+        "empty": 0.1391743574434426
+      },
+      "consoleErrors": [],
+      "ms": 197.4123329999984
+    },
+    {
+      "url": "http://127.0.0.1:54857/products/4",
+      "status": 200,
+      "title": "ステンレス電気ケトル | こもれび雑貨店",
+      "flags": [
+        {
+          "key": "broken",
+          "text": "undefined、NaN、null、{{ }} のような、プログラムの値や記号がそのまま画面に出ている",
+          "p": 0.9767956949070814,
+          "source": "model"
+        },
+        {
+          "key": "rule",
+          "text": "テンプレートの変数がそのまま出ている",
+          "p": 1,
+          "source": "rule"
+        }
+      ],
+      "scores": {
+        "error": 0.09966951176875452,
+        "notfound": 0.12674102587633174,
+        "broken": 0.9767956949070814,
+        "empty": 0.15642365080250675
+      },
+      "consoleErrors": [],
+      "ms": 1259.4878329999992
+    },
+    {
+      "url": "http://127.0.0.1:54857/products/5",
+      "status": 200,
+      "title": "ハンドドリップコーヒーセット | こもれび雑貨店",
+      "flags": [],
+      "scores": {
+        "error": 0.08874396966699503,
+        "notfound": 0.13237724862828365,
+        "broken": 0.1947503889055318,
+        "empty": 0.13819199634489415
+      },
+      "consoleErrors": [],
+      "ms": 192.00695799999994
+    },
+    {
+      "url": "http://127.0.0.1:54857/products/6",
+      "status": 200,
+      "title": "波佐見焼マグカップ | こもれび雑貨店",
+      "flags": [],
+      "scores": {
+        "error": 0.09426938623665568,
+        "notfound": 0.12231356188862424,
+        "broken": 0.013691216143822358,
+        "empty": 0.13134375633455478
+      },
+      "consoleErrors": [],
+      "ms": 607.242542
+    },
+    {
+      "url": "http://127.0.0.1:54857/products/7",
+      "status": 200,
+      "title": "リネンクッションカバー | こもれび雑貨店",
+      "flags": [],
+      "scores": {
+        "error": 0.09993438192034997,
+        "notfound": 0.15669026559904767,
+        "broken": 0.026024715417918617,
+        "empty": 0.18284553839419904
+      },
+      "consoleErrors": [],
+      "ms": 914.475375
+    },
+    {
+      "url": "http://127.0.0.1:54857/products/8",
+      "status": 200,
+      "title": "アロマディフューザー | こもれび雑貨店",
+      "flags": [],
+      "scores": {
+        "error": 0.08765037632613429,
+        "notfound": 0.13779062248955742,
+        "broken": 0.19180709457310177,
+        "empty": 0.14835671704136433
+      },
+      "consoleErrors": [],
+      "ms": 190.8174999999992
+    },
+    {
+      "url": "http://127.0.0.1:54857/products/9",
+      "status": 200,
+      "title": "LEDデスクライト | こもれび雑貨店",
+      "flags": [],
+      "scores": {
+        "error": 0.08582260259503811,
+        "notfound": 0.13857054721574538,
+        "broken": 0.19095954288488728,
+        "empty": 0.14108570411943933
+      },
+      "consoleErrors": [],
+      "ms": 194.2439579999991
+    },
+    {
+      "url": "http://127.0.0.1:54857/terms",
+      "status": 200,
+      "title": "利用規約 | こもれび雑貨店",
+      "flags": [
+        {
+          "key": "empty",
+          "text": "本来表示されるはずの内容がなく、画面がほとんど空である",
+          "p": 0.6041850158892811,
+          "source": "model"
+        }
+      ],
+      "scores": {
+        "error": 0.11094626437508573,
+        "notfound": 0.12642779724437805,
+        "broken": 0.09727012327650254,
+        "empty": 0.6041850158892811
+      },
+      "consoleErrors": [],
+      "ms": 764.7887920000003
+    }
+  ]
+}

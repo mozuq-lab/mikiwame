@@ -1,0 +1,20 @@
+name: 商品を2つ買う
+url: /
+tags: [public, sauce]
+steps:
+  - ユーザー名に「standard_user」を入れる
+  - パスワードに「secret_sauce」を入れる
+  - ログインする
+  - バックパックをカートに入れる
+  - 自転車用ライトをカートに入れる
+  - 確認: カートのアイコンに2と表示されている
+  - 買い物かごの中身を見る
+  - 確認: カートに Sauce Labs Backpack と Sauce Labs Bike Light が入っている
+  - 購入手続きに進む
+  - 名に「Taro」を入れる
+  - 姓に「Yamada」を入れる
+  - 郵便番号に「1000001」を入れる
+  - 次の確認画面へ進む
+  - 確認: 合計金額が表示されている
+  - 注文を確定する
+  - 「Thank you for your order!」と表示されている

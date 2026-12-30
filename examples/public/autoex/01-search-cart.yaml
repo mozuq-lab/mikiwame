@@ -1,0 +1,12 @@
+name: ジーンズを検索してカートに入れる
+url: /products
+tags: [public, autoex]
+steps:
+  - 商品検索に「jeans」と入れる
+  - 検索の虫眼鏡ボタンを押す
+  - 確認: 検索結果にジーンズが表示されている
+  - Soft Stretch Jeans をカートに入れる
+  - 確認: カートに追加されたことを知らせるダイアログが出ている
+  - 買い物を続ける
+  - ヘッダーのカートを開く
+  - 確認: カートに Soft Stretch Jeans が入っている
